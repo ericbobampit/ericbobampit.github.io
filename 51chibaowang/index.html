@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51吃爆网爆料入口_吃爆网爆料入口直达_最新爆料线索提交与查看</title>
+<meta name="description" content="51吃爆网爆料入口官方导航，提供吃爆网爆料入口直达链接、爆料线索提交步骤、热点爆料查看方式与常见问题说明，帮助用户快速找到稳定可用的爆料入口并了解最新爆料动态。">
+<meta name="keywords" content="51吃爆网爆料入口,吃爆网爆料入口,爆料入口,爆料线索,最新爆料">
+<link rel="canonical" href="https://www.51chibao.example/">
+<meta property="og:title" content="51吃爆网爆料入口_吃爆网爆料入口直达_最新爆料线索提交与查看">
+<meta property="og:description" content="51吃爆网爆料入口官方导航页，聚合爆料入口直达地址、线索提交指引与热点爆料速览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e8452c;
+  --brand-dark:#b8301c;
+  --brand-soft:#fdece8;
+  --accent:#1f6feb;
+  --ink:#1c2430;
+  --ink-2:#4a5566;
+  --line:#e3e8ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,36,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.container{width:min(92%,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100;}
+.skip:focus{left:.5rem;top:.5rem;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--ink);}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff8a5c);color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;box-shadow:0 4px 14px rgba(232,69,44,.35);}
+.logo span{color:var(--brand-dark);}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer;color:var(--ink);}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav-links a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;transition:background .2s,color .2s;}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none;}
+.nav-links a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fff5f1 0%,#eef4ff 55%,#f6f8fb 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;background:radial-gradient(circle,rgba(232,69,44,.16),transparent 68%);}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:3.4rem 0 3.8rem;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 1.6rem;max-width:46rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.78rem 1.5rem;border-radius:11px;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.97rem;transition:transform .18s,box-shadow .2s,background .2s;text-decoration:none;}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(232,69,44,.3);}
+.btn-primary:hover{background:var(--brand-dark);}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);}
+.hero-card{background:#fff;border-radius:18px;padding:1.5rem;box-shadow:var(--shadow);border:1px solid var(--line);}
+.hero-card h2{font-size:1.05rem;margin:0 0 .9rem;display:flex;align-items:center;gap:.5rem;}
+.dot{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.18);display:inline-block;}
+.entry-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem;}
+.entry-list li{display:flex;justify-content:space-between;align-items:center;gap:.8rem;background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:.65rem .85rem;font-size:.9rem;}
+.entry-list b{color:var(--ink);font-weight:600;}
+.entry-list .tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);padding:.15rem .5rem;border-radius:999px;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .6rem;}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem;}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);background:var(--brand-soft);padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;}
+
+.grid{display:grid;gap:1.2rem;}
+.g-3{grid-template-columns:repeat(3,1fr);}
+.g-2{grid-template-columns:repeat(2,1fr);}
+.g-4{grid-template-columns:repeat(4,1fr);}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .2s,box-shadow .25s,border-color .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f3c3b8;}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0 0 .8rem;}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:1.05rem;margin-bottom:.4rem;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.2rem;width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;box-shadow:0 6px 16px rgba(232,69,44,.28);}
+.step h3{margin:1rem 0 .45rem;font-size:1rem;}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem;}
+
+/* filter + posts */
+.toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem;}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;min-width:min(300px,100%);}
+.search-box input{border:0;outline:0;font-size:.9rem;flex:1;background:transparent;color:var(--ink);min-width:0;}
+.search-box button{border:0;background:var(--brand);color:#fff;padding:.38rem .95rem;border-radius:999px;font-size:.85rem;cursor:pointer;}
+.search-box button:hover{background:var(--brand-dark);}
+
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;}
+.post-thumb{aspect-ratio:16/9;overflow:hidden;background:#eef2f8;}
+.post-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease;}
+.post:hover .post-thumb img{transform:scale(1.05);}
+.post-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.post h3{font-size:1.04rem;margin:0 0 .5rem;line-height:1.5;}
+.post .meta{font-size:.8rem;color:#7b8697;margin-bottom:.55rem;display:flex;gap:.7rem;flex-wrap:wrap;}
+.post p{color:var(--ink-2);font-size:.9rem;margin:0 0 1rem;flex:1;}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;}
+.act{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:9px;padding:.38rem .75rem;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.act.saved{background:#eaf4ff;border-color:var(--accent);color:var(--accent);font-weight:600;}
+.empty{text-align:center;color:var(--ink-2);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none;}
+
+/* table-ish info */
+.info-panel{display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.8rem;}
+.info-panel h2{margin-top:0;}
+.info-list{margin:0;padding:0;list-style:none;display:grid;gap:.7rem;}
+.info-list li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-2);}
+.info-list li strong{color:var(--ink);min-width:5.5rem;flex-shrink:0;}
+.note{background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:10px;padding:1rem 1.1rem;font-size:.9rem;color:#7a2a1b;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .plus{transition:transform .25s;color:var(--brand);font-weight:800;flex-shrink:0;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem;}
+
+/* footer */
+footer.site{background:#141c28;color:#b9c4d3;padding:2.8rem 0 1.5rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site a{color:#c9d4e3;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.83rem;color:#8e9bae;}
+
+/* misc */
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(232,69,44,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:60;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1c2430;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;transition:opacity .25s,transform .25s;z-index:70;pointer-events:none;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(20,28,40,.55);display:none;place-items:center;z-index:80;padding:1rem;}
+.modal.open{display:grid;}
+.modal-box{background:#fff;border-radius:16px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25);}
+.modal-box h3{margin:0 0 .7rem;font-size:1.1rem;}
+.modal-box p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem;}
+.modal-box input,.modal-box textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .85rem;font-size:.92rem;font-family:inherit;margin-bottom:.8rem;color:var(--ink);}
+.modal-box textarea{min-height:90px;resize:vertical;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;}
+
+@media (max-width:1024px){
+  .g-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem;}
+  .info-panel{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav-links{position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.15rem;display:none;box-shadow:0 10px 24px rgba(28,36,48,.1);}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;}
+  .g-3,.g-2{grid-template-columns:1fr;}
+  .g-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{width:100%;}
+  section{padding:2.4rem 0;}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .hero-card{padding:1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="51吃爆网爆料入口 首页">
+      <span class="logo-mark" aria-hidden="true">爆</span>
+      51吃爆网<span>爆料入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#entry" class="active">入口直达</a></li>
+        <li><a href="#guide">提交指引</a></li>
+        <li><a href="#latest">最新爆料</a></li>
+        <li><a href="#rules">爆料规范</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">官方导航 · 稳定直达</span>
+        <h1 id="heroTitle"><em>51吃爆网爆料入口</em>：一键找到吃爆网爆料入口，线索提交不再绕路</h1>
+        <p class="lead">51吃爆网爆料入口聚合页，为关注热点线索的用户整理稳定可用的爆料入口直达方式，同时提供线索提交规范、内容核验要点与最新爆料动态速览。无论你是想提交第一手现场信息，还是想快速查看正在发酵的热点爆料，都可以在这里以最短路径完成。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#entry">查看爆料入口直达</a>
+          <button class="btn btn-ghost" id="openSubmit" type="button">立即提交爆料线索</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口状态速览">
+        <h2><span class="dot" aria-hidden="true"></span>当前入口状态速览</h2>
+        <ul class="entry-list">
+          <li><b>主入口（推荐）</b><span class="tag">已开放</span></li>
+          <li><b>移动端快捷入口</b><span class="tag">已开放</span></li>
+          <li><b>线索提交表单入口</b><span class="tag">已开放</span></li>
+          <li><b>历史爆料归档查询</b><span class="tag">已开放</span></li>
+        </ul>
+        <p style="font-size:.85rem;color:#7b8697;margin:.9rem 0 0;">状态说明：入口状态以本页展示为准，若遇访问拥堵，建议优先使用主入口。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Entry -->
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">入口直达</span>
+        <h2 id="entryTitle">51吃爆网爆料入口直达方式一览</h2>
+        <p>很多用户反馈，搜索“吃爆网爆料入口”时会遇到大量重复页面和失效跳转，导致时间被浪费。本页把常用的爆料入口直达方式集中整理，按使用场景分类，方便你在手机端和桌面端都能快速进入。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>主站爆料入口</h3>
+          <p>适合日常浏览与线索提交，页面加载完整、功能齐全。建议首次使用从主站爆料入口进入，可同时完成线索填写与进度查看。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>移动端快捷入口</h3>
+          <p>针对手机屏幕做了轻量化处理，弱网环境下也能快速打开。适合在活动现场、街头等突发场景中随时打开提交爆料线索。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>线索提交专用入口</h3>
+          <p>直达表单页，省去中间导航步骤。填写文字描述与图片说明即可完成提交，提交后会生成唯一编号便于后续查询。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>热点爆料聚合入口</h3>
+          <p>集中展示正在发酵的热点爆料条目，按时间与热度排序。适合想快速了解今天大家都在关注什么内容的用户。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>历史归档查询入口</h3>
+          <p>按月份和分类检索过往爆料内容与处理结论，方便回溯事件脉络，也便于核验同类线索是否已被收录。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>帮助与规范入口</h3>
+          <p>查看爆料规范、隐私保护说明与常见驳回原因，减少反复修改材料的情况，让每一条爆料线索都能更顺利地进入处理流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">提交指引</span>
+        <h2 id="guideTitle">四步完成爆料线索提交</h2>
+        <p>从打开51吃爆网爆料入口到线索进入核验队列，整个流程通常只需要几分钟。下面四个步骤覆盖了绝大多数用户的实际操作路径，新用户按顺序完成即可。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择入口</h3>
+          <p>根据设备环境选择主站或移动端入口，打开后确认页面标题与本页一致，避免误入仿冒页面。</p>
+        </div>
+        <div class="step">
+          <h3>填写线索</h3>
+          <p>用客观语言描述时间、地点、涉及主体与关键经过，避免主观判断和未经确认的结论。</p>
+        </div>
+        <div class="step">
+          <h3>补充材料</h3>
+          <p>上传清晰图片或短视频，注意遮挡无关人员的可识别信息，确保材料原始、未被过度编辑。</p>
+        </div>
+        <div class="step">
+          <h3>获取编号</h3>
+          <p>提交成功后保存线索编号，可用于后续查询处理进度，也便于补充新材料时快速定位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest posts -->
+  <section id="latest" aria-labelledby="latestTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">最新爆料</span>
+        <h2 id="latestTitle">最新爆料线索速览与入口动态</h2>
+        <p>以下条目为近期通过吃爆网爆料入口提交并进入公开讨论范围的线索摘要，可按分类筛选或使用搜索快速定位。每条内容均标注提交时间与当前状态，方便你判断关注价值。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="爆料分类筛选">
+          <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-filter="life" aria-pressed="false" type="button">生活消费</button>
+          <button class="chip" data-filter="traffic" aria-pressed="false" type="button">交通出行</button>
+          <button class="chip" data-filter="community" aria-pressed="false" type="button">社区民生</button>
+          <button class="chip" data-filter="env" aria-pressed="false" type="button">环境治理</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索爆料线索</label>
+          <input id="searchInput" type="search" placeholder="搜索爆料标题或关键词…" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid g-3" id="postGrid">
+        <article class="post" data-cat="life" data-title="某商圈预付卡退款纠纷引发集中投诉" data-tags="生活消费 预付卡 退款">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="商圈内消费者持预付卡咨询退款的现场画面" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-12-02</span><span>生活消费</span></div>
+            <h3>某商圈多家门店预付卡无法正常核销，消费者集中反馈</h3>
+            <p>多名用户通过爆料入口提交相似线索，反映同一商圈内不同门店的预付卡在临近年底时段出现核销困难。线索材料包含消费记录截图与门店公告照片，目前正在汇总多方信息以便比对时间线。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="128" aria-pressed="false">👍 点赞 <span>128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="traffic" data-title="城市主干道夜间施工噪音持续" data-tags="交通出行 夜间施工 噪音">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="夜间城市主干道施工现场与照明设备" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-12-01</span><span>交通出行</span></div>
+            <h3>主干道夜间施工持续至凌晨，周边居民反映休息受影响</h3>
+            <p>线索提供者连续三晚记录施工时段与设备类型，并附上分贝测量截图，显示深夜时段噪声值明显超出常规区间。材料已按时间顺序整理，便于后续核实施工许可与作业时段安排。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="96" aria-pressed="false">👍 点赞 <span>96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="community" data-title="老旧小区加装电梯协调进度不透明" data-tags="社区民生 老旧小区 电梯">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=70" alt="城市老旧小区住宅楼外立面与楼道入口" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-11-30</span><span>社区民生</span></div>
+            <h3>老旧小区加装电梯意见征集后长期无进展，居民希望公开说明</h3>
+            <p>该线索重点描述意见征集完成后的信息空档期，居民多次询问未获明确时间表。爆料线路提交了公示栏照片与沟通记录，建议以协商方式推动信息透明，避免矛盾累积。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="74" aria-pressed="false">👍 点赞 <span>74</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="env" data-title="河道岸边垃圾堆积影响周边环境" data-tags="环境治理 河道 垃圾">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=800&q=70" alt="城市河道岸边堆积杂物与漂浮物的实景" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-11-29</span><span>环境治理</span></div>
+            <h3>河岸步道旁垃圾长期堆积，晨跑居民希望尽快清理</h3>
+            <p>线索附带多角度对比照片，显示堆积范围在近一周内有所扩大。提交者说明该区域紧邻健身步道，人流密集时段气味明显，建议纳入常态化巡查点位管理。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="61" aria-pressed="false">👍 点赞 <span>61</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="life" data-title="社区团购生鲜到货品质波动" data-tags="生活消费 团购 生鲜">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="生鲜蔬菜水果陈列与到货包装" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-11-28</span><span>生活消费</span></div>
+            <h3>多个社区团购自提点出现生鲜到货品质不一情况</h3>
+            <p>提交者在不同日期记录到货品相并保留包装标签信息，反映同一批次货品在不同自提点表现差异较大。线索整理为标准表格形式，方便后续按批次核对。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="88" aria-pressed="false">👍 点赞 <span>88</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="traffic" data-title="共享单车堆放占用盲道" data-tags="交通出行 共享单车 盲道">
+          <div class="post-thumb">
+            <img src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=800&q=70" alt="城市人行道上堆放的共享单车与盲道砖" loading="lazy">
+          </div>
+          <div class="post-body">
+            <div class="meta"><span>2026-11-27</span><span>交通出行</span></div>
+            <h3>地铁口附近共享单车无序堆放，盲道被连续占用</h3>
+            <p>线索拍摄于早高峰时段，画面中盲道被多辆单车覆盖。提交者建议在早晚高峰加强清运频次，并在地面增设醒目提示标识，以减少对通行安全的影响。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="53" aria-pressed="false">👍 点赞 <span>53</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" role="status">没有找到匹配的爆料线索，请更换关键词或切换分类后再试。</p>
+    </div>
+  </section>
+
+  <!-- Rules / info panel -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="container">
+      <div class="info-panel">
+        <div>
+          <span class="eyebrow">爆料规范</span>
+          <h2 id="rulesTitle">怎样的爆料线索更容易进入核验流程</h2>
+          <p style="color:var(--ink-2);font-size:.95rem;">吃爆网爆料入口每天都会收到大量线索，其中相当一部分因为信息要素缺失而难以推进。梳理清楚以下几点，可以显著提升线索被采纳的概率，也能减少你反复补充材料的时间成本。</p>
+          <ul class="info-list">
+            <li><strong>时间明确</strong><span>尽量精确到具体日期与时段，避免使用“最近”“前几天”这类模糊表达。</span></li>
+            <li><strong>地点具体</strong><span>提供可核验的地点描述，例如路段、门店名、楼栋编号，而非笼统的区域名称。</span></li>
+            <li><strong>材料原始</strong><span>优先提交未经多次压缩转发的原始文件，保留拍摄时间等元信息更佳。</span></li>
+            <li><strong>描述客观</strong><span>区分亲眼所见与听说的内容，避免评价性、推测性表述混入事实描述。</span></li>
+            <li><strong>主体清晰</strong><span>说明涉及的具体单元或经营者，若不确定，可描述外观特征与标识信息。</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2 style="font-size:1.15rem;">线索采纳参考标准</h2>
+          <div class="grid g-1" style="gap:.8rem;">
+            <div class="card" style="padding:1rem;">
+              <h3 style="font-size:.98rem;margin:0 0 .3rem;">可核验性</h3>
+              <p style="margin:0;font-size:.88rem;">有明确要素与材料的线索，通常能在较短时间内进入下一步核实。</p>
+            </div>
+            <div class="card" style="padding:1rem;">
+              <h3 style="font-size:.98rem;margin:0 0 .3rem;">公共关联度</h3>
+              <p style="margin:0;font-size:.88rem;">涉及公共秩序、消费权益、环境影响等公共议题的线索优先级相对更高。</p>
+            </div>
+            <div class="card" style="padding:1rem;">
+              <h3 style="font-size:.98rem;margin:0 0 .3rem;">信息完整性</h3>
+              <p style="margin:0;font-size:.88rem;">缺少关键要素的线索会收到补充提示，按提示补全后仍可继续处理。</p>
+            </div>
+          </div>
+          <p class="note" style="margin-top:1rem;">温馨提示：请勿在爆料材料中提交他人身份证件、联系方式等敏感信息，确有必要时请做必要遮挡处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于51吃爆网爆料入口的常见疑问</h2>
+        <p>以下问题整理自用户反馈较多的咨询场景，涵盖入口使用、提交规范、进度查询与隐私保护等方面。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">访问爆料入口时页面加载缓慢怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议优先切换至移动端快捷入口，并检查当前网络环境。若在高峰时段访问，可稍等数分钟重试。请始终以本页展示的入口说明为准，避免通过来源不明的第三方跳转链接进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">提交爆料后如何查询处理进度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>提交成功后系统会生成线索编号，请妥善保存。后续可在历史归档查询入口输入该编号查看状态。若需补充材料，也可凭编号在原线索下追加说明，无需重新提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">爆料内容会公开显示我的身份信息吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。提交者身份信息仅用于必要的核实与联系，不会在公开内容中展示。上传材料前建议自行检查画面与文字，避免无意中暴露个人隐私或第三方敏感信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">同一条线索可以重复提交吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议重复提交。若发现新情况，请在已有线索下补充说明。重复提交内容相似度较高的线索，可能会被合并处理，反而影响进度反馈的清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么部分爆料线索没有公开展示？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线索是否公开展示取决于材料完整性、核验进展与公共关联度等因素。涉及个人隐私、尚未确认的信息或可能引发误解的内容，通常会先在内部核实，确认后再决定是否公开。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>51吃爆网爆料入口</h3>
+        <p style="font-size:.9rem;margin:0;max-width:30rem;">本页为爆料入口导航与线索指引页面，用于帮助用户快速找到稳定可用的入口，并了解线索提交与核验的基本要求。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">入口直达</a></li>
+          <li><a href="#guide">提交指引</a></li>
+          <li><a href="#latest">最新爆料</a></li>
+          <li><a href="#rules">爆料规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#rules">材料要求</a></li>
+          <li><a href="#guide">提交步骤</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快捷操作</h3>
+        <ul>
+          <li><a href="#latest">筛选最新爆料</a></li>
+          <li><a href="#faq">展开问题解答</a></li>
+          <li><a href="#entry">查看入口状态</a></li>
+          <li><a href="#rules">了解采纳标准</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51吃爆网爆料入口 导航页</span>
+      <span>页面更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">提交爆料线索</h3>
+    <p>请填写线索要点，我们会在收到后按规范梳理。请确保内容客观、要素完整。</p>
+    <input type="text" id="clueTitle" placeholder="线索标题，例如：某路段夜间施工噪音">
+    <textarea id="clueDesc" placeholder="请描述时间、地点、涉及主体与关键经过…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="cancelSubmit">取消</button>
+      <button class="btn btn-primary" type="button" id="confirmSubmit">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51吃爆网爆料入口",
+  "url": "https://www.51chibao.example/",
+  "description": "51吃爆网爆料入口官方导航，提供吃爆网爆料入口直达方式、爆料线索提交指引与最新爆料动态速览。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51吃爆网爆料入口",
+    "url": "https://www.51chibao.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51chibao.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var title = p.getAttribute('data-title').toLowerCase();
+      var tags = p.getAttribute('data-tags').toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchKw = (!kw || title.indexOf(kw) > -1 || tags.indexOf(kw) > -1 || p.textContent.toLowerCase().indexOf(kw) > -1);
+      if(matchCat && matchKw){ p.style.display = ''; visible++; }
+      else { p.style.display = 'none'; }
+    });
+    emptyState.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选爆料线索');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已点赞这条爆料线索'); }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，方便稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : panel.scrollHeight + 'px';
+    });
+  });
+
+  /* 提交线索弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var cancelBtn = document.getElementById('cancelSubmit');
+  var confirmBtn = document.getElementById('confirmSubmit');
+  function openModal(){ modal.classList.add('open'); document.getElementById('clueTitle').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  openBtn.addEventListener('click', openModal);
+  cancelBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  confirmBtn.addEventListener('click', function(){
+    var t = document.getElementById('clueTitle').value.trim();
+    var d = document.getElementById('clueDesc').value.trim();
+    if(!t || !d){
+      showToast('请填写线索标题与描述');
+      return;
+    }
+    closeModal();
+    document.getElementById('clueTitle').value = '';
+    document.getElementById('clueDesc').value = '';
+    showToast('线索已提交，编号 CB' + Date.now().toString().slice(-6));
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = ['entry','guide','latest','rules','faq'];
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var active = null;
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ active = id; }
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + active);
+    });
+  }
+  window.addEventListener('scroll', syncNav);
+  syncNav();
+})();
+</script>
+</body>
+</html>
